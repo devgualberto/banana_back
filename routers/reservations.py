@@ -1,0 +1,1 @@
+# Rotas para todas as operações RESTful

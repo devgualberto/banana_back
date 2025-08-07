@@ -1,0 +1,1 @@
+# Modelos atualizados com Location, Room e Reservation (campos completos)
